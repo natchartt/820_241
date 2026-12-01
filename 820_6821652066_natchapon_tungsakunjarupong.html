@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Member Registration</title>
+</head>
+<body>
+<h2>สมัครสมาชิก / Member Registration</h2>
+<form>
+  <input type="text" placeholder="Username" required><br><br>
+  <input type="password" placeholder="รหัสผ่าน / Password" minlength="6" required><br>
+  (ไม่ต่ำกว่า 6 ตัว / at least 6 characters)<br><br>
+  <input type="password" placeholder="ยืนยันรหัสผ่าน / Repeat Password" minlength="6" required><br>
+  (ไม่ต่ำกว่า 6 ตัว / at least 6 characters)<br><br>
+  <input type="text" placeholder="ชื่อ-นามสกุล (Name-Lastname)" required><br>
+  (ต้องตรงกับบัตรประชาชน/นักเรียน/as shown in your passport)<br><br>
+  ปีเกิด (Birth year)
+  <select required>
+    <option value="">กรุณาเลือก (Please select)</option>
+    <option>2005</option>
+    <option>2004</option>
+    <option>2003</option>
+    <option>2002</option>
+    <option>2001</option>
+    <option>2000</option>
+  </select><br><br>
+  เพศ (Sex)
+  <select required>
+    <option value="">กรุณาเลือก (Please select)</option>
+    <option>ชาย</option>
+    <option>หญิง</option>
+  </select><br><br>
+  <input type="text" placeholder="LINE ID (Optional)"><br><br>
+  <input type="text" placeholder="ที่อยู่จัดส่ง (Shipping Address)" required><br><br>
+  <input type="tel" placeholder="โทรศัพท์มือถือ (Mobile Phone)" required><br><br>
+  <input type="email" placeholder="อีเมล (Email)" required><br><br>
+  <p>หมายเหตุ: กรุณาตรวจสอบข้อมูลทุกช่องให้ถูกต้อง เพราะแก้ไขภายหลังไม่ได้</p>
+  <input type="checkbox" required> ข้าพเจ้ายอมรับ เงื่อนไขและข้อกำหนด<br><br>
+  <button type="submit">สมัครสมาชิก</button>
+</form>
+</body>
+</html>
